@@ -4319,4 +4319,12 @@
 		"updatedname" "kz_nassau"
 		"OnlyNominate" "0"
 	}
+	"kz_adventure"
+	{
+		"workshop_id" "3854054016"
+		"enabled" "1"
+		"filename" "kz_adventure"
+		"updatedname" "kz_adventure"
+		"OnlyNominate" "0"
+	}
 }
