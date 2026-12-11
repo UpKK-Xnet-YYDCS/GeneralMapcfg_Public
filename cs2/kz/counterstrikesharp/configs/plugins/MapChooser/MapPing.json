@@ -1778,5 +1778,9 @@
   {
     "MapName": "kz_slide_airjump",
     "WorkshopId": "3847885566"
+  },
+  {
+    "MapName": "kz_apiisnotresponding",
+    "WorkshopId": "3835890711"
   }
 ]
