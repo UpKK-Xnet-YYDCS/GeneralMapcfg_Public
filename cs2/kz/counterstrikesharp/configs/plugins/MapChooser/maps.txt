@@ -4327,4 +4327,12 @@
 		"updatedname" "kz_adventure"
 		"OnlyNominate" "0"
 	}
+	"kz_hb_sountain"
+	{
+		"workshop_id" "3848136438"
+		"enabled" "1"
+		"filename" "kz_hb_sountain"
+		"updatedname" "kz_hb_sountain"
+		"OnlyNominate" "0"
+	}
 }
