@@ -1782,5 +1782,13 @@
   {
     "MapName": "kz_apiisnotresponding",
     "WorkshopId": "3835890711"
+  },
+  {
+    "MapName": "kz_blackforest",
+    "WorkshopId": "3812792491"
+  },
+  {
+    "MapName": "kz_lionharder",
+    "WorkshopId": "3850119927"
   }
 ]
