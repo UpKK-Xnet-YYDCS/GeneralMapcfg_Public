@@ -4335,4 +4335,20 @@
 		"updatedname" "kz_hb_sountain"
 		"OnlyNominate" "0"
 	}
+	"kz_bluuu"
+	{
+		"workshop_id" "3856286243"
+		"enabled" "1"
+		"filename" "kz_bluuu"
+		"updatedname" "kz_bluuu"
+		"OnlyNominate" "0"
+	}
+	"kz_portalclimb"
+	{
+		"workshop_id" "3855942352"
+		"enabled" "1"
+		"filename" "kz_portalclimb"
+		"updatedname" "kz_portalclimb"
+		"OnlyNominate" "0"
+	}
 }
