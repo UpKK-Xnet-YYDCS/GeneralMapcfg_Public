@@ -1790,5 +1790,9 @@
   {
     "MapName": "kz_lionharder",
     "WorkshopId": "3850119927"
+  },
+  {
+    "MapName": "kz_aurajoki",
+    "WorkshopId": "3829464841"
   }
 ]
