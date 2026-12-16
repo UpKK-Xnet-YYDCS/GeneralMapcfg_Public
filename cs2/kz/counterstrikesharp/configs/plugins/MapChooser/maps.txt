@@ -4351,4 +4351,12 @@
 		"updatedname" "kz_portalclimb"
 		"OnlyNominate" "0"
 	}
+	"kz_dublin_one"
+	{
+		"workshop_id" "3856728790"
+		"enabled" "1"
+		"filename" "kz_dublin_one"
+		"updatedname" "kz_dublin_one"
+		"OnlyNominate" "0"
+	}
 }
