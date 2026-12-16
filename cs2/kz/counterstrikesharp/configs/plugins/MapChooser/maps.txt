@@ -4359,4 +4359,20 @@
 		"updatedname" "kz_dublin_one"
 		"OnlyNominate" "0"
 	}
+	"kz_kept WIP"
+	{
+		"workshop_id" "3857152234"
+		"enabled" "1"
+		"filename" "kz_kept WIP"
+		"updatedname" "kz_kept WIP"
+		"OnlyNominate" "0"
+	}
+	"kz_xibalba"
+	{
+		"workshop_id" "3856958467"
+		"enabled" "1"
+		"filename" "kz_xibalba"
+		"updatedname" "kz_xibalba"
+		"OnlyNominate" "0"
+	}
 }
