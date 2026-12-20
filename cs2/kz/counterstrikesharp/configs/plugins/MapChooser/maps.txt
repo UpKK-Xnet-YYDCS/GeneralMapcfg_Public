@@ -4383,4 +4383,20 @@
 		"updatedname" "kz_runeward"
 		"OnlyNominate" "0"
 	}
+	"kz_avoria"
+	{
+		"workshop_id" "3859362161"
+		"enabled" "1"
+		"filename" "kz_avoria"
+		"updatedname" "kz_avoria"
+		"OnlyNominate" "0"
+	}
+	"kz_sandbox"
+	{
+		"workshop_id" "3857964540"
+		"enabled" "1"
+		"filename" "kz_sandbox"
+		"updatedname" "kz_sandbox"
+		"OnlyNominate" "0"
+	}
 }
