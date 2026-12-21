@@ -1798,5 +1798,9 @@
   {
     "MapName": "kz_how2slide",
     "WorkshopId": "3832249551"
+  },
+  {
+    "MapName": "kz_baxter",
+    "WorkshopId": "3819196793"
   }
 ]
