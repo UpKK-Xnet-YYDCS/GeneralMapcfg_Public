@@ -1802,5 +1802,13 @@
   {
     "MapName": "kz_baxter",
     "WorkshopId": "3819196793"
+  },
+  {
+    "MapName": "kz_surf_larry",
+    "WorkshopId": "3860470048"
+  },
+  {
+    "MapName": "kz_avoria",
+    "WorkshopId": "3859362161"
   }
 ]
