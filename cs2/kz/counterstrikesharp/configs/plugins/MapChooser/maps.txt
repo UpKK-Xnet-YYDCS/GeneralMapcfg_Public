@@ -4431,4 +4431,20 @@
 		"updatedname" "kz_xmas2026"
 		"OnlyNominate" "0"
 	}
+	"kz_cyberpunk"
+	{
+		"workshop_id" "3862246655"
+		"enabled" "1"
+		"filename" "kz_cyberpunk"
+		"updatedname" "kz_cyberpunk"
+		"OnlyNominate" "0"
+	}
+	"kz_cf_axis"
+	{
+		"workshop_id" "3862059318"
+		"enabled" "1"
+		"filename" "kz_cf_axis"
+		"updatedname" "kz_cf_axis"
+		"OnlyNominate" "0"
+	}
 }
