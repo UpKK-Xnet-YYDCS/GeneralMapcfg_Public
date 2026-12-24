@@ -4407,4 +4407,28 @@
 		"updatedname" "kz_surf_larry"
 		"OnlyNominate" "0"
 	}
+	"kz_chillin"
+	{
+		"workshop_id" "3862020501"
+		"enabled" "1"
+		"filename" "kz_chillin"
+		"updatedname" "kz_chillin"
+		"OnlyNominate" "0"
+	}
+	"kz_cf_kiwi"
+	{
+		"workshop_id" "3861680469"
+		"enabled" "1"
+		"filename" "kz_cf_kiwi"
+		"updatedname" "kz_cf_kiwi"
+		"OnlyNominate" "0"
+	}
+	"kz_xmas2026"
+	{
+		"workshop_id" "3860266945"
+		"enabled" "1"
+		"filename" "kz_xmas2026"
+		"updatedname" "kz_xmas2026"
+		"OnlyNominate" "0"
+	}
 }
