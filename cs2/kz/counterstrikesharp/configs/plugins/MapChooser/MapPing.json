@@ -1810,5 +1810,17 @@
   {
     "MapName": "kz_avoria",
     "WorkshopId": "3859362161"
+  },
+  {
+    "MapName": "kz_cf_kiwi",
+    "WorkshopId": "3861680469"
+  },
+  {
+    "MapName": "kz_cf_axis",
+    "WorkshopId": "3862059318"
+  },
+  {
+    "MapName": "kz_chillin",
+    "WorkshopId": "3862020501"
   }
 ]
