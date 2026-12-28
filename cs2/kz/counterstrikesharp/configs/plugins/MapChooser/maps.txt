@@ -4463,4 +4463,20 @@
 		"updatedname" "kz_dublin_two"
 		"OnlyNominate" "0"
 	}
+	"kz_draintrain"
+	{
+		"workshop_id" "3865291652"
+		"enabled" "1"
+		"filename" "kz_draintrain"
+		"updatedname" "kz_draintrain"
+		"OnlyNominate" "0"
+	}
+	"kz_skpist"
+	{
+		"workshop_id" "3864972711"
+		"enabled" "1"
+		"filename" "kz_skpist"
+		"updatedname" "kz_skpist"
+		"OnlyNominate" "0"
+	}
 }
