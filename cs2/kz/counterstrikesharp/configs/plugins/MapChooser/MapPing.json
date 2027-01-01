@@ -1822,5 +1822,9 @@
   {
     "MapName": "kz_chillin",
     "WorkshopId": "3862020501"
+  },
+  {
+    "MapName": "kz_dublin_two",
+    "WorkshopId": "3863384722"
   }
 ]
