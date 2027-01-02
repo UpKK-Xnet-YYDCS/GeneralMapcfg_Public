@@ -4495,4 +4495,36 @@
 		"updatedname" "kz_slide_in_autumn"
 		"OnlyNominate" "0"
 	}
+	"kz_lastwork_p2"
+	{
+		"workshop_id" "3867999558"
+		"enabled" "1"
+		"filename" "kz_lastwork_p2"
+		"updatedname" "kz_lastwork_p2"
+		"OnlyNominate" "0"
+	}
+	"kz_espoir"
+	{
+		"workshop_id" "3867935404"
+		"enabled" "1"
+		"filename" "kz_espoir"
+		"updatedname" "kz_espoir"
+		"OnlyNominate" "0"
+	}
+	"kz_liberty"
+	{
+		"workshop_id" "3867848728"
+		"enabled" "1"
+		"filename" "kz_liberty"
+		"updatedname" "kz_liberty"
+		"OnlyNominate" "0"
+	}
+	"kz_verdant"
+	{
+		"workshop_id" "3852635447"
+		"enabled" "1"
+		"filename" "kz_verdant"
+		"updatedname" "kz_verdant"
+		"OnlyNominate" "0"
+	}
 }
